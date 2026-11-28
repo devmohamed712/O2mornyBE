@@ -119,10 +119,6 @@ namespace O2morny.Infrastructure
             services.AddSignalR();
             #endregion
 
-            #region Swagger
-            services.AddSwaggerGen();
-            #endregion
-
             services.Configure<AdminSettings>(configuration.GetSection("AdminSettings"));
             services.AddScoped<IApplicationDbContext, O2mornyContext>();
             services.AddScoped<ICurrentUserService, CurrentUserService>();

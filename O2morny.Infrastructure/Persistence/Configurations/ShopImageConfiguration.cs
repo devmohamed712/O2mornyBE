@@ -26,6 +26,11 @@ namespace O2morny.Infrastructure.Persistence.Configurations
             builder.Property(x => x.IsMain)
                 .IsRequired();
 
+            builder.HasOne(x => x.Shop)
+                .WithMany(x => x.Images)
+                .HasForeignKey(x => x.ShopId)
+                .OnDelete(DeleteBehavior.Restrict);
+
             builder.HasIndex(x => x.ShopId)
                 .IsUnique()
                 .HasFilter("[IsMain] = 1");

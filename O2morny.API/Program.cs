@@ -34,7 +34,7 @@ builder.Services.AddCors(options =>
             "https://localhost").AllowAnyHeader().AllowAnyMethod().AllowCredentials();
     });
 });
-
+builder.Services.AddSwaggerGen();
 builder.Services.AddInfrastructure(builder.Configuration);
 builder.Services.AddApplication(builder.Configuration);
 

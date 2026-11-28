@@ -12,7 +12,7 @@ using O2morny.Infrastructure.Persistence;
 namespace O2morny.Infrastructure.Persistence.Migrations
 {
     [DbContext(typeof(O2mornyContext))]
-    [Migration("20261006151256_initial")]
+    [Migration("20261128195148_initial")]
     partial class initial
     {
         /// <inheritdoc />

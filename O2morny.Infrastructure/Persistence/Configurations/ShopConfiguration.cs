@@ -54,16 +54,6 @@ namespace O2morny.Infrastructure.Persistence.Configurations
                 .WithMany(x => x.Shops)
                 .HasForeignKey(x => x.CityId)
                 .OnDelete(DeleteBehavior.Restrict);
-
-            builder.HasMany(x => x.WorkingHours)
-                .WithOne(x => x.Shop)
-                .HasForeignKey(x => x.ShopId)
-                .OnDelete(DeleteBehavior.Restrict);
-
-            builder.HasMany(x => x.Images)
-                .WithOne(x => x.Shop)
-                .HasForeignKey(x => x.ShopId)
-                .OnDelete(DeleteBehavior.Restrict);
         }
     }
 }
